@@ -4,6 +4,9 @@
 
 SWE @ Frizzle (YC S25) &nbsp;·&nbsp; 2x Hackathon Winner
 
+
+Working on https://cognivo.live/
+
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aaravjaichand.com-1a1a1a?style=flat-square&logo=safari&logoColor=white)](https://aaravjaichand.com)
